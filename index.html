@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio Muh. Kamal - Web Developer, Data & Cybersecurity Enthusiast.">
+  <title>Muh. Kamal | Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">MK</span>
+        <span>Muhamad Kamal</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-shape shape-1"></div>
+      <div class="hero-shape shape-2"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="pulse-dot"></span> Available for opportunities</div>
+          <h1>Hello, I'm <span>Muhamad Kamal</span></h1>
+          <h2>IT Developer <b>&</b> Cybersecurity Enthusiast</h2>
+          <p>
+            Saya membangun solusi digital berbasis web, data, automation, dan
+            machine learning dengan fokus pada sistem yang rapi, aman, dan mudah digunakan.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Lihat Project <span>→</span></a>
+            <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+          </div>
+
+          <div class="mini-stats">
+            <div><strong>PHP</strong><span>Web Development</span></div>
+            <div><strong>Python</strong><span>Data & ML</span></div>
+            <div><strong>Security</strong><span>Cybersecurity</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="orb orb-a"></div>
+          <div class="orb orb-b"></div>
+          <div class="profile-card">
+            <div class="profile-photo">
+              <!-- Ganti dengan foto sendiri jika sudah tersedia:-->
+                <img src="gambar/kamall.png" alt="Muh. Kamal"> 
+              <div class="initial-avatar">MK</div>
+            </div>
+            <div class="floating-tag tag-code">&lt;/&gt; Web</div>
+            <div class="floating-tag tag-data">AI · ML</div>
+            <div class="floating-tag tag-sec">🔐 Security</div>
+            <div class="profile-caption">
+              <span class="caption-line"></span>
+              <div>
+                <strong>Build. Secure. Improve.</strong>
+                <small>Digital Solution Portfolio</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">ABOUT ME</span>
+          <h2>Turning ideas into <span>digital solutions.</span></h2>
+          <p>Profil singkat, fokus, dan cara saya bekerja.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-card">
+              <div class="about-card-top">
+                <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
+                <span class="window-title">about-me.js</span>
+              </div>
+              <pre><code><span class="pink">const</span> developer = {
+  name: <span class="green">"Muh. Kamal"</span>,
+  focus: [
+    <span class="green">"Web Development"</span>,
+    <span class="green">"Cybersecurity"</span>,
+    <span class="green">"Data & AI"</span>
+  ],
+  mindset: <span class="green">"Keep learning"</span>,
+  goal: <span class="green">"Build useful systems"</span>
+};</code></pre>
+            </div>
+          </div>
+
+          <div class="about-copy reveal delay-1">
+            <h3>Developer dengan fokus pada teknologi yang berdampak.</h3>
+            <p>
+              Saya adalah fresh graduate S1 Teknik Informatika yang tertarik pada
+              pengembangan sistem informasi, pengolahan data, keamanan sistem,
+              dan penerapan AI/machine learning.
+            </p>
+            <p>
+              Saya terbiasa mengembangkan project dari tahap perancangan,
+              implementasi database, pembuatan antarmuka, integrasi API,
+              hingga analisis dan pengujian sistem.
+            </p>
+
+            <div class="info-list">
+              <div><span>🎓</span><div><small>Education</small><strong>S1 Teknik Informatika</strong></div></div>
+              <div><span>💻</span><div><small>Specialization</small><strong>Web, Data & Security</strong></div></div>
+              <div><span>📍</span><div><small>Based in</small><strong>Surabaya, Indonesia</strong></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="section-kicker">MY SKILLS</span>
+          <h2>Tools I use to <span>build & solve.</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">⌘</div>
+            <h3>Web Development</h3>
+            <p>PHP Native, HTML5, CSS3, JavaScript, Bootstrap, MySQL, PostgreSQL.</p>
+            <div class="skill-tags"><span>PHP</span><span>JS</span><span>Bootstrap</span><span>SQL</span></div>
+          </div>
+
+          <div class="skill-card reveal delay-1">
+            <div class="skill-icon">◉</div>
+            <h3>Data & Machine Learning</h3>
+            <p>Pengolahan data, dashboard, analitik, prediction, dan model machine learning.</p>
+            <div class="skill-tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span></div>
+          </div>
+
+          <div class="skill-card reveal delay-2">
+            <div class="skill-icon">♢</div>
+            <h3>Cybersecurity</h3>
+            <p>Security awareness, analisis log, threat intelligence, vulnerability & risk assessment.</p>
+            <div class="skill-tags"><span>Security</span><span>Log Analysis</span><span>Threat Intel</span></div>
+          </div>
+
+          <div class="skill-card reveal delay-3">
+            <div class="skill-icon">↗</div>
+            <h3>Tools & Workflow</h3>
+            <p>VS Code, Git, GitHub, XAMPP, API integration, database design, dan dokumentasi.</p>
+            <div class="skill-tags"><span>Git</span><span>GitHub</span><span>API</span><span>VS Code</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">SELECTED PROJECTS</span>
+          <h2>Projects that <span>show what I can do.</span></h2>
+          <p>Beberapa project yang dapat ditampilkan sebagai portfolio utama.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <div class="project-thumb thumb-purple">
+              <div class="mock-dashboard">
+                <div class="mock-top"></div>
+                <div class="mock-body">
+                  <div class="mock-sidebar"></div>
+                  <div class="mock-content">
+                    <i></i><i></i><i></i>
+                    <div class="mock-chart"></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-number">01</span>
+            </div>
+            <div class="project-content">
+              <span class="project-label">BUSINESS SYSTEM · MACHINE LEARNING</span>
+              <h3>Joy Gadai Cemerlang — Appraisal System</h3>
+              <p>
+                Sistem penaksiran barang gadai berbasis web dengan dashboard,
+                histori transaksi, estimasi nilai, dan integrasi machine learning.
+              </p>
+              <div class="project-stack"><span>PHP</span><span>MySQL</span><span>Python</span><span>Flask</span><span>ML</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-thumb thumb-blue">
+              <div class="mock-browser">
+                <div class="browser-bar"></div>
+                <div class="browser-lines"><b></b><b></b><b></b><b></b></div>
+              </div>
+              <span class="project-number">02</span>
+            </div>
+            <div class="project-content">
+              <span class="project-label">WEB APPLICATION</span>
+              <h3>JGC Management Dashboard</h3>
+              <p>Dashboard transaksi, pelanggan, pendanaan, laporan, analytics, dan import Excel.</p>
+              <div class="project-stack"><span>PHP</span><span>Bootstrap</span><span>DataTables</span><span>Chart.js</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-2">
+            <div class="project-thumb thumb-dark">
+              <div class="security-panel">
+                <span>SECURITY</span>
+                <strong>ANALYSIS</strong>
+                <div class="security-bars"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <span class="project-number">03</span>
+            </div>
+            <div class="project-content">
+              <span class="project-label">CYBERSECURITY</span>
+              <h3>Security & Log Analysis Concept</h3>
+              <p>Konsep monitoring, analisis log, threat intelligence, dan penguatan keamanan sistem.</p>
+              <div class="project-stack"><span>Security</span><span>Logs</span><span>Risk</span><span>Monitoring</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-green">
+              <div class="iot-panel">
+                <div class="iot-circle">32°</div>
+                <div class="iot-status">NORMAL</div>
+              </div>
+              <span class="project-number">04</span>
+            </div>
+            <div class="project-content">
+              <span class="project-label">IOT · MONITORING</span>
+              <h3>ESP32 Monitoring System</h3>
+              <p>Monitoring suhu berbasis ESP32, sensor, dashboard, dan pencatatan histori.</p>
+              <div class="project-stack"><span>ESP32</span><span>IoT</span><span>Sensor</span><span>Blynk</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-thumb thumb-orange">
+              <div class="data-panel">
+                <div class="data-bar"></div><div class="data-bar"></div><div class="data-bar"></div>
+                <div class="data-table"></div>
+              </div>
+              <span class="project-number">05</span>
+            </div>
+            <div class="project-content">
+              <span class="project-label">DATA · ANALYTICS</span>
+              <h3>Business Analytics & Reporting</h3>
+              <p>Pengolahan data dan visualisasi untuk membantu pengambilan keputusan bisnis.</p>
+              <div class="project-stack"><span>Python</span><span>SQL</span><span>Charts</span><span>Analytics</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-2">
+            <div class="project-thumb thumb-pink">
+              <div class="phone-panel">
+                <div class="phone-screen">
+                  <span>JOY</span>
+                  <small>Digital Solution</small>
+                  <div></div><div></div>
+                </div>
+              </div>
+              <span class="project-number">06</span>
+            </div>
+            <div class="project-content">
+              <span class="project-label">DIGITAL PRODUCT</span>
+              <h3>Business Ecosystem Concept</h3>
+              <p>Konsep digitalisasi untuk mendukung ekosistem usaha dan proses operasional perusahaan.</p>
+              <div class="project-stack"><span>Product</span><span>Web</span><span>UI/UX</span><span>System</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey" id="experience">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="section-kicker">MY JOURNEY</span>
+          <h2>Learning, building, <span>growing.</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span>EDUCATION</span>
+              <h3>S1 Teknik Informatika</h3>
+              <p>Memperkuat fondasi pemrograman, database, jaringan, sistem informasi, dan pengembangan aplikasi.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal delay-1">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span>PROJECT DEVELOPMENT</span>
+              <h3>Membangun Sistem Digital</h3>
+              <p>Mengembangkan aplikasi web untuk administrasi, transaksi, dashboard, laporan, dan kebutuhan bisnis.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal delay-2">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span>CURRENT FOCUS</span>
+              <h3>Cybersecurity · Data · AI</h3>
+              <p>Memperluas kemampuan pada keamanan sistem, analitik data, automation, dan machine learning.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-copy">
+            <span class="section-kicker">LET'S CONNECT</span>
+            <h2>Have a project or opportunity?</h2>
+            <p>Mari berdiskusi mengenai project, pekerjaan, kolaborasi, atau solusi digital.</p>
+            <div class="contact-links">
+              <a href="mhmdkamal905@gmail.com">✉ mhmdkamal905@gmail.com</a>
+              <a href="https://github.com/mhmdkamal905-lab" target="_blank" rel="noopener">◉ GitHub Profile</a>
+              <a href="https://www.instagram.com/@MHMDKAML" target="_blank" rel="noopener">Instagram</a>
+            </div>
+          </div>
+
+        <form class="contact-form" id="contactForm">
+    
+    <div class="form-row">
+        <input 
+            type="text" 
+            id="name" 
+            placeholder="Nama Anda" 
+            required
+        >
+
+        <input 
+            type="email" 
+            id="email" 
+            placeholder="Email Anda" 
+            required
+        >
+    </div>
+
+    <input 
+        type="text" 
+        id="subject" 
+        placeholder="Subjek" 
+        required
+    >
+
+    <textarea 
+        id="message" 
+        rows="5" 
+        placeholder="Tulis pesan..." 
+        required
+    ></textarea>
+
+    <button class="btn btn-primary" type="submit">
+        Kirim ke WhatsApp <span>→</span>
+    </button>
+
+    <p class="form-note" id="formNote"></p>
+
+</form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a href="#home" class="brand"><span class="brand-mark">MK</span><span>Muh. Kamal</span></a>
+      <p>© <span id="year"></span> Mr. Kamal. Built with passion & code.</p>
+      <a href="#home" class="back-top">↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
